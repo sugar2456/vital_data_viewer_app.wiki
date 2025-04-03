@@ -10,6 +10,7 @@ fitbitのweb apiからデータを取得して、グラフ化できるような�
 なので、flutterでアプリを作っているが、  
 基本的にはデスクトップ環境(windows/macOS)からの動作を想定している。
 
-野良アプリなので、windowsならWindows SmartScreen、macならGatekeeperでアプリがブロックされるので、
-ソースコードを確認してセキュリティに問題ないと判断できた方から
+野良アプリなので、windowsならWindows SmartScreen、  
+macならGatekeeperでアプリがブロックされるので、  
+ソースコードを確認してセキュリティに問題ないと判断できた方から. 
 アプリの実行許可をして起動してもらったと思います。
